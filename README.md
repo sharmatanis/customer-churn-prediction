@@ -1,4 +1,4 @@
-# Customer churn prediction (guided project)
+# Customer churn prediction 
 
 Which telecom customers are likely to leave? Data: IBM Telco Customer Churn (7,043 customers, 26.5% churned).
 
