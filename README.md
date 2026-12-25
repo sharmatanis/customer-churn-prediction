@@ -14,5 +14,3 @@ Test offers that move month-to-month customers to longer contracts. This is a co
 ## Run it
     pip install -r requirements.txt
     python train.py
-
-Built with AI assistance.
